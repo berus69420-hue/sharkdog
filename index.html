@@ -177,8 +177,14 @@
         <div class="container">
             <span class="section-tag center">CHART</span>
             <h2 class="section-title center">ride the <span class="cyan-glow-text">wave</span> 🌊</h2>
+            
+            <div class="chart-switcher">
+                <button class="chart-tab active" id="btnGecko">GeckoTerminal</button>
+                <button class="chart-tab" id="btnDex">DexScreener</button>
+            </div>
+
             <div class="chart-container">
-                <iframe id="geckoterminal-embed" title="GeckoTerminal Chart" src="https://www.geckoterminal.com/solana/pools/8gEtFeKeRt1QREkU51dRih9pQ39PyYpRRZTyLg2v5qFn?embed=1&info=0&swaps=0" style="width:100%;height:500px;border:0;border-radius:16px;" loading="lazy"></iframe>
+                <iframe id="chartEmbed" title="Live Chart" src="https://www.geckoterminal.com/solana/pools/8gEtFeKeRt1QREkU51dRih9pQ39PyYpRRZTyLg2v5qFn?embed=1&info=1&swaps=1" style="width:100%;height:500px;border:0;border-radius:16px;" loading="lazy"></iframe>
             </div>
         </div>
     </section>

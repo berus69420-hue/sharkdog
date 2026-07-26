@@ -174,6 +174,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
     animEls.forEach(el => observer.observe(el));
 
+    // ---- Live Chart Switcher (GeckoTerminal <-> DexScreener) ----
+    const btnGecko = document.getElementById('btnGecko');
+    const btnDex = document.getElementById('btnDex');
+    const chartEmbed = document.getElementById('chartEmbed');
+
+    if (btnGecko && btnDex && chartEmbed) {
+        btnGecko.addEventListener('click', () => {
+            btnGecko.classList.add('active');
+            btnDex.classList.remove('active');
+            chartEmbed.src = "https://www.geckoterminal.com/solana/pools/8gEtFeKeRt1QREkU51dRih9pQ39PyYpRRZTyLg2v5qFn?embed=1&info=1&swaps=1";
+        });
+
+        btnDex.addEventListener('click', () => {
+            btnDex.classList.add('active');
+            btnGecko.classList.remove('active');
+            chartEmbed.src = "https://dexscreener.com/solana/8gEtFeKeRt1QREkU51dRih9pQ39PyYpRRZTyLg2v5qFn?embed=1&theme=dark&trades=0&info=0";
+        });
+    }
+
     // ---- Smooth Scroll ----
     document.querySelectorAll('a[href^="#"]').forEach(a => {
         a.addEventListener('click', e => {
