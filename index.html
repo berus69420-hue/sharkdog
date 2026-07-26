@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$SHARKDOG — The Goodest Boy in the Ocean 🦈🐕</title>
+    <meta name="description" content="$SHARKDOG is the cutest CTO on Solana. A viral meme, a community, a whole lotta woof.">
+    <meta name="theme-color" content="#00E5FF">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/jpeg" href="assets/sharkdoglogo.jpeg">
+    <link rel="apple-touch-icon" href="assets/sharkdoglogo.jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Canvas Ocean Particles -->
+    <canvas id="oceanCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <img src="assets/sharkdoglogo.jpeg" alt="$SHARKDOG" class="nav-logo-img">
+                <span>$SHARKDOG</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about">Lore</a>
+                <a href="#viral">Viral Origin</a>
+                <a href="#chart">Chart</a>
+                <a href="#howtobuy">How to Buy</a>
+            </div>
+            <div class="nav-socials">
+                <a href="https://x.com/i/communities/2015095879372578889" target="_blank" class="social-btn" title="X Community" aria-label="X Community">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                </a>
+                <a href="https://dexscreener.com/solana/8gEtFeKeRt1QREkU51dRih9pQ39PyYpRRZTyLg2v5qFn" target="_blank" class="social-btn" title="DexScreener" aria-label="DexScreener">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 16l2-4 3 2 3-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto" id="heroVideo" class="hero-video">
+                <source src="assets/hero.mp4" type="video/mp4">
+            </video>
+            <div class="hero-video-fallback" id="heroFallback">
+                <img src="assets/sharkdoglogo.jpeg" alt="$SHARKDOG" class="mascot-bounce-img">
+            </div>
+            <div class="hero-video-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-pulse"></span>
+                CTO ON SOLANA
+            </div>
+            <h1 class="hero-title">
+                <span class="title-shark">SHARK</span><span class="title-dog">DOG</span>
+            </h1>
+            <p class="hero-sub">the goodest boy in the ocean 🦈🐕</p>
+
+            <div class="hero-ca">
+                <div class="ca-box" id="caBox">
+                    <span class="ca-label">CA</span>
+                    <span class="ca-text" id="caText">8gEtFeKeRt1QREkU51dRih9pQ39PyYpRRZTyLg2v5qFn</span>
+                    <button class="ca-copy-btn" id="caCopyBtn" aria-label="Copy CA">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                        <span class="copy-tooltip" id="copyTooltip">Copied! 🦈</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="https://raydium.io/swap/?inputMint=sol&outputMint=8gEtFeKeRt1QREkU51dRih9pQ39PyYpRRZTyLg2v5qFn" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Buy $SHARKDOG 🦈</a>
+                <a href="#about" class="btn btn-ghost">The Lore 🐕</a>
+            </div>
+        </div>
+
+        <!-- Wave divider at hero bottom -->
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,60 C360,100 720,20 1080,60 C1260,80 1380,70 1440,60 L1440,100 L0,100 Z" fill="var(--bg-dark)"/></svg>
+        </div>
+    </section>
+
+    <!-- Marquee Ticker -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>🦈 $SHARKDOG</span><span>COMMUNITY TAKEOVER</span><span>SOLANA</span><span>WOOF WOOF 🐕</span><span>THE GOODEST BOY</span>
+                <span>🦈 $SHARKDOG</span><span>COMMUNITY TAKEOVER</span><span>SOLANA</span><span>WOOF WOOF 🐕</span><span>THE GOODEST BOY</span>
+                <span>🦈 $SHARKDOG</span><span>COMMUNITY TAKEOVER</span><span>SOLANA</span><span>WOOF WOOF 🐕</span><span>THE GOODEST BOY</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 1: Lore Section (Spacious layout, larger mascot video size) -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Left: Larger Mascot Video Card -->
+                <div class="about-media-col">
+                    <div class="mascot-video-card">
+                        <video autoplay muted loop playsinline preload="auto" class="about-video" id="shortSlotVideo">
+                            <source src="assets/shortslot.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <!-- Right: Lore Story Text -->
+                <div class="about-text-col">
+                    <span class="section-tag">THE LORE</span>
+                    <h2 class="section-title">how a puppy became a <span class="cyan-glow-text">legend</span> 🐕</h2>
+                    
+                    <p class="about-desc">
+                        It started with a tweet. <a href="https://x.com/sharktoofs1/status/2080504714207064447" target="_blank" class="inline-link">@sharktoofs1</a> posted the most adorable thing the internet had ever seen — a fluffy puppy wearing a shark costume. 32K likes. 842K views. Pure viral energy.
+                    </p>
+                    <p class="about-desc">
+                        The community didn't just share it — they <strong class="cyan-glow-text">claimed it</strong>. When the original dev left, the pack stepped up. CTO. Community Takeover. SharkDog is now 100% community-owned and community-driven.
+                    </p>
+
+                    <div class="about-stats">
+                        <div class="stat-pill">🦈 CTO</div>
+                        <div class="stat-pill">🐕 Community</div>
+                        <div class="stat-pill">🌊 Solana</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+            <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="var(--bg-darker)"/>
+        </svg>
+    </div>
+
+    <!-- Section 2: Viral Tweet Origin (Dedicated section down middle) -->
+    <section id="viral" class="section section-dark">
+        <div class="container text-center-container">
+            <span class="section-tag center">VIRAL ORIGIN</span>
+            <h2 class="section-title center">32K Likes. <span class="cyan-glow-text">842K Views.</span></h2>
+            <p class="section-sub-center">The original viral post by @sharktoofs1 that launched the $SHARKDOG movement.</p>
+
+            <div class="tweet-centered-wrap">
+                <div class="cute-tweet-frame">
+                    <div class="cute-tweet-header">
+                        <div class="frame-dots"><span></span><span></span><span></span></div>
+                        <span class="frame-title">viral tweet ✦ @sharktoofs1</span>
+                    </div>
+                    <div class="cute-tweet-body">
+                        <a href="https://x.com/sharktoofs1/status/2080504714207064447" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/tweet.png" alt="SharkDog Tweet" class="cute-tweet-img">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider wave-flip">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+            <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="var(--bg-dark)"/>
+        </svg>
+    </div>
+
+    <!-- Chart Section -->
+    <section id="chart" class="section">
+        <div class="container">
+            <span class="section-tag center">CHART</span>
+            <h2 class="section-title center">ride the <span class="cyan-glow-text">wave</span> 🌊</h2>
+            <div class="chart-container">
+                <iframe id="geckoterminal-embed" title="GeckoTerminal Chart" src="https://www.geckoterminal.com/solana/pools/8gEtFeKeRt1QREkU51dRih9pQ39PyYpRRZTyLg2v5qFn?embed=1&info=0&swaps=0" style="width:100%;height:500px;border:0;border-radius:16px;" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+            <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="var(--bg-darker)"/>
+        </svg>
+    </div>
+
+    <!-- How to Buy -->
+    <section id="howtobuy" class="section section-dark">
+        <div class="container">
+            <span class="section-tag center">HOW TO BUY</span>
+            <h2 class="section-title center">join the <span class="cyan-glow-text">pack</span> 🐕</h2>
+
+            <div class="steps-row">
+                <div class="step-item">
+                    <div class="step-num">1</div>
+                    <h4>get a wallet</h4>
+                    <p>Download Phantom or any Solana wallet. Fund it with SOL.</p>
+                </div>
+                <div class="step-divider"></div>
+                <div class="step-item">
+                    <div class="step-num">2</div>
+                    <h4>get SOL</h4>
+                    <p>Buy SOL on any exchange and send it to your wallet.</p>
+                </div>
+                <div class="step-divider"></div>
+                <div class="step-item">
+                    <div class="step-num">3</div>
+                    <h4>swap</h4>
+                    <p>Paste the CA on Raydium or Jupiter, set slippage, and swap. 🦈</p>
+                </div>
+            </div>
+
+            <div class="buy-ca-section">
+                <div class="ca-box ca-box-lg" id="caBox2">
+                    <span class="ca-label">CA</span>
+                    <span class="ca-text" id="caText2">8gEtFeKeRt1QREkU51dRih9pQ39PyYpRRZTyLg2v5qFn</span>
+                    <button class="ca-copy-btn" id="caCopyBtn2" aria-label="Copy CA">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                        <span class="copy-tooltip" id="copyTooltip2">Copied! 🦈</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+                <path d="M0,40 C360,80 720,0 1080,40 C1260,60 1380,50 1440,40 L1440,80 L0,80 Z" fill="var(--bg-footer)"/>
+            </svg>
+        </div>
+        <div class="footer-inner">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="footer-logo">
+                        <img src="assets/sharkdoglogo.jpeg" alt="$SHARKDOG" class="nav-logo-img">
+                        <span>$SHARKDOG</span>
+                    </div>
+                    <div class="footer-socials">
+                        <a href="https://x.com/i/communities/2015095879372578889" target="_blank" class="social-btn" title="X Community">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="https://dexscreener.com/solana/8gEtFeKeRt1QREkU51dRih9pQ39PyYpRRZTyLg2v5qFn" target="_blank" class="social-btn" title="DexScreener">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 16l2-4 3 2 3-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-disclaimer">$SHARKDOG is a meme. Not financial advice. DYOR. Don't ape more than you can afford to lose. Woof 🐕</p>
+                <p class="footer-copy">© 2025 $SHARKDOG · swimming on Solana 🦈🌊</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
