@@ -763,37 +763,65 @@ a { text-decoration: none; color: inherit; }
     transform: translateY(0);
 }
 
-/* ---- Responsive ---- */
+/* ---- Responsive Mobile Optimization ---- */
 @media (max-width: 960px) {
-    .floating-cards-row {
+    .about-grid {
         grid-template-columns: 1fr;
-        gap: 32px;
+        gap: 36px;
     }
-    .story-floating-card { padding: 28px; }
+    .mascot-video-card {
+        max-width: 380px;
+        margin: 0 auto;
+    }
+    .about-text-col {
+        text-align: center;
+    }
+    .about-stats {
+        justify-content: center;
+    }
 }
 
 @media (max-width: 768px) {
+    .section { padding: 60px 0; }
+    
+    .nav-inner { padding: 0 16px; }
     .nav-links {
         display: none;
         position: absolute;
         top: 100%; left: 0; right: 0;
-        background: rgba(10, 26, 46, 0.95);
-        backdrop-filter: blur(16px);
+        background: rgba(10, 26, 46, 0.96);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
         flex-direction: column;
-        padding: 16px 24px;
-        gap: 14px;
+        padding: 20px 24px;
+        gap: 16px;
         border-bottom: 1px solid var(--border);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
     }
     .nav-links.open { display: flex; }
     .mobile-menu-btn { display: flex; }
     .nav-socials { display: none; }
 
-    .steps-row { flex-direction: column; gap: 24px; align-items: center; }
-    .step-divider { width: 80px; height: 1px; margin: 0; }
+    .hero-content { padding: 0 16px; }
+    .hero-title { font-size: clamp(3rem, 12vw, 5.5rem); }
+    .hero-sub { font-size: 0.95rem; }
+    
+    .ca-box { max-width: 100%; padding: 8px 12px; }
+    .ca-text { font-size: 0.7rem; max-width: 180px; }
+    .ca-box-lg .ca-text { font-size: 0.72rem; max-width: 220px; }
 
-    .footer-top { flex-direction: column; gap: 16px; }
+    .cute-tweet-frame { max-width: 320px; }
 
-    .hero-title { font-size: clamp(3.5rem, 12vw, 7rem); }
-    .ca-text { font-size: 0.65rem; max-width: 200px; }
-    .ca-box-lg .ca-text { font-size: 0.7rem; max-width: 260px; }
+    .steps-row { flex-direction: column; gap: 20px; align-items: center; }
+    .step-divider { width: 60px; height: 1px; margin: 0; }
+
+    .footer-top { flex-direction: column; gap: 16px; text-align: center; }
+}
+
+@media (max-width: 480px) {
+    .hero-title { font-size: 3.2rem; }
+    .hero-badge { font-size: 0.6rem; padding: 4px 14px; }
+    .ca-text { max-width: 150px; font-size: 0.65rem; }
+    .btn { padding: 12px 22px; font-size: 0.82rem; }
+    .stat-pill { padding: 6px 14px; font-size: 0.75rem; }
 }
