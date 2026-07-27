@@ -784,6 +784,26 @@ a { text-decoration: none; color: inherit; }
     opacity: 0.5;
 }
 
+.footer-credits {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    text-align: center;
+    margin-top: 6px;
+    opacity: 0.75;
+    font-family: var(--font-display);
+}
+
+.credits-link {
+    color: var(--cyan);
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.credits-link:hover {
+    opacity: 0.85;
+    text-decoration: underline;
+}
+
 /* ---- Scroll Animations ---- */
 .anim {
     opacity: 0;
